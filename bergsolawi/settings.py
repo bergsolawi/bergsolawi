@@ -185,9 +185,7 @@ STORAGES = {
     },
 }
 
-VOCABULARY = {
-    "from": "{} ({})"  # Absender von E-mails werden als „Name (Bergsolawi)“ angegeben.
-}
+VOCABULARY = defaults.german()
 
 WHITELIST_EMAILS = []
 
