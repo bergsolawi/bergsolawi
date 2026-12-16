@@ -19,6 +19,7 @@ DEBUG = os.environ.get("JUNTAGRICO_DEBUG", "False") == "True"
 ALLOWED_HOSTS = [
     "intern.bergsolawi.ch",
     "bergsolawi.juntagrico.science",
+    "bergsolawi-staging.juntagrico.app",
     "localhost",
     "0.0.0.0",
 ]
